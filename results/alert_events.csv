@@ -1,0 +1,109 @@
+dataset,model,seed,drift,breach_step,alarm_esi_step,early_esi,alarm_feature_step,early_feature,alarm_confidence_step,early_confidence
+Breast cancer,Logistic Regression,42,covariate,3.0,,False,,False,3.0,False
+Breast cancer,Logistic Regression,42,prior,,,False,,False,3.0,False
+Breast cancer,Logistic Regression,42,gradual,3.0,,False,,False,3.0,False
+Breast cancer,Logistic Regression,42,concept,3.0,,False,,False,3.0,False
+Breast cancer,Random Forest,42,covariate,3.0,3.0,False,3.0,False,3.0,False
+Breast cancer,Random Forest,42,prior,4.0,6.0,False,,False,,False
+Breast cancer,Random Forest,42,gradual,4.0,4.0,False,6.0,False,4.0,False
+Breast cancer,Random Forest,42,concept,3.0,,False,,False,,False
+Breast cancer,Extra Trees,42,covariate,3.0,3.0,False,3.0,False,,False
+Breast cancer,Extra Trees,42,prior,4.0,5.0,False,,False,,False
+Breast cancer,Extra Trees,42,gradual,4.0,3.0,True,6.0,False,5.0,False
+Breast cancer,Extra Trees,42,concept,3.0,3.0,False,,False,,False
+Breast cancer,Logistic Regression,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Breast cancer,Logistic Regression,123,prior,5.0,,False,4.0,True,,False
+Breast cancer,Logistic Regression,123,gradual,4.0,,False,5.0,False,4.0,False
+Breast cancer,Logistic Regression,123,concept,3.0,,False,,False,,False
+Breast cancer,Random Forest,123,covariate,3.0,3.0,False,3.0,False,,False
+Breast cancer,Random Forest,123,prior,,,False,4.0,False,,False
+Breast cancer,Random Forest,123,gradual,3.0,4.0,False,5.0,False,5.0,False
+Breast cancer,Random Forest,123,concept,3.0,,False,,False,,False
+Breast cancer,Extra Trees,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Breast cancer,Extra Trees,123,prior,,,False,4.0,False,,False
+Breast cancer,Extra Trees,123,gradual,4.0,4.0,False,5.0,False,5.0,False
+Breast cancer,Extra Trees,123,concept,3.0,,False,,False,,False
+Breast cancer,Logistic Regression,2026,covariate,3.0,6.0,False,3.0,False,3.0,False
+Breast cancer,Logistic Regression,2026,prior,6.0,,False,4.0,True,,False
+Breast cancer,Logistic Regression,2026,gradual,4.0,3.0,True,4.0,False,4.0,False
+Breast cancer,Logistic Regression,2026,concept,3.0,,False,3.0,False,,False
+Breast cancer,Random Forest,2026,covariate,3.0,3.0,False,3.0,False,3.0,False
+Breast cancer,Random Forest,2026,prior,,4.0,False,4.0,False,,False
+Breast cancer,Random Forest,2026,gradual,3.0,5.0,False,4.0,False,4.0,False
+Breast cancer,Random Forest,2026,concept,3.0,3.0,False,3.0,False,,False
+Breast cancer,Extra Trees,2026,covariate,3.0,3.0,False,3.0,False,3.0,False
+Breast cancer,Extra Trees,2026,prior,,4.0,False,4.0,False,,False
+Breast cancer,Extra Trees,2026,gradual,4.0,3.0,True,4.0,False,4.0,False
+Breast cancer,Extra Trees,2026,concept,3.0,3.0,False,3.0,False,,False
+Wine,Logistic Regression,42,covariate,3.0,5.0,False,3.0,False,3.0,False
+Wine,Logistic Regression,42,prior,,4.0,False,4.0,False,3.0,False
+Wine,Logistic Regression,42,gradual,3.0,,False,5.0,False,4.0,False
+Wine,Logistic Regression,42,concept,3.0,,False,,False,3.0,False
+Wine,Random Forest,42,covariate,3.0,,False,3.0,False,3.0,False
+Wine,Random Forest,42,prior,,4.0,False,4.0,False,4.0,False
+Wine,Random Forest,42,gradual,4.0,,False,5.0,False,3.0,True
+Wine,Random Forest,42,concept,3.0,,False,,False,3.0,False
+Wine,Extra Trees,42,covariate,3.0,,False,3.0,False,3.0,False
+Wine,Extra Trees,42,prior,,4.0,False,4.0,False,,False
+Wine,Extra Trees,42,gradual,5.0,,False,5.0,False,4.0,True
+Wine,Extra Trees,42,concept,3.0,,False,,False,,False
+Wine,Logistic Regression,123,covariate,3.0,,False,3.0,False,3.0,False
+Wine,Logistic Regression,123,prior,,4.0,False,4.0,False,,False
+Wine,Logistic Regression,123,gradual,5.0,,False,5.0,False,6.0,False
+Wine,Logistic Regression,123,concept,3.0,,False,,False,,False
+Wine,Random Forest,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Wine,Random Forest,123,prior,,4.0,False,4.0,False,,False
+Wine,Random Forest,123,gradual,4.0,6.0,False,4.0,False,4.0,False
+Wine,Random Forest,123,concept,3.0,,False,,False,,False
+Wine,Extra Trees,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Wine,Extra Trees,123,prior,,4.0,False,4.0,False,,False
+Wine,Extra Trees,123,gradual,5.0,,False,4.0,True,4.0,True
+Wine,Extra Trees,123,concept,3.0,,False,,False,,False
+Wine,Logistic Regression,2026,covariate,3.0,,False,3.0,False,3.0,False
+Wine,Logistic Regression,2026,prior,,3.0,False,3.0,False,4.0,False
+Wine,Logistic Regression,2026,gradual,4.0,,False,4.0,False,3.0,True
+Wine,Logistic Regression,2026,concept,3.0,,False,,False,3.0,False
+Wine,Random Forest,2026,covariate,3.0,3.0,False,3.0,False,3.0,False
+Wine,Random Forest,2026,prior,,3.0,False,3.0,False,,False
+Wine,Random Forest,2026,gradual,4.0,4.0,False,4.0,False,4.0,False
+Wine,Random Forest,2026,concept,3.0,,False,,False,,False
+Wine,Extra Trees,2026,covariate,3.0,,False,3.0,False,,False
+Wine,Extra Trees,2026,prior,,3.0,False,3.0,False,,False
+Wine,Extra Trees,2026,gradual,4.0,,False,5.0,False,,False
+Wine,Extra Trees,2026,concept,3.0,,False,,False,,False
+Digits,Logistic Regression,42,covariate,3.0,,False,3.0,False,,False
+Digits,Logistic Regression,42,prior,,4.0,False,6.0,False,,False
+Digits,Logistic Regression,42,gradual,5.0,,False,4.0,True,,False
+Digits,Logistic Regression,42,concept,3.0,,False,,False,,False
+Digits,Random Forest,42,covariate,3.0,6.0,False,3.0,False,3.0,False
+Digits,Random Forest,42,prior,,6.0,False,6.0,False,,False
+Digits,Random Forest,42,gradual,4.0,6.0,False,4.0,False,3.0,True
+Digits,Random Forest,42,concept,3.0,,False,,False,,False
+Digits,Extra Trees,42,covariate,3.0,4.0,False,3.0,False,3.0,False
+Digits,Extra Trees,42,prior,,6.0,False,6.0,False,,False
+Digits,Extra Trees,42,gradual,4.0,5.0,False,4.0,False,3.0,True
+Digits,Extra Trees,42,concept,3.0,,False,,False,,False
+Digits,Logistic Regression,123,covariate,3.0,5.0,False,3.0,False,3.0,False
+Digits,Logistic Regression,123,prior,,5.0,False,5.0,False,3.0,False
+Digits,Logistic Regression,123,gradual,5.0,5.0,False,4.0,True,3.0,True
+Digits,Logistic Regression,123,concept,3.0,,False,,False,3.0,False
+Digits,Random Forest,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Digits,Random Forest,123,prior,,5.0,False,5.0,False,,False
+Digits,Random Forest,123,gradual,4.0,3.0,True,4.0,False,3.0,True
+Digits,Random Forest,123,concept,3.0,,False,,False,,False
+Digits,Extra Trees,123,covariate,3.0,3.0,False,3.0,False,3.0,False
+Digits,Extra Trees,123,prior,,5.0,False,5.0,False,,False
+Digits,Extra Trees,123,gradual,5.0,4.0,True,4.0,True,4.0,True
+Digits,Extra Trees,123,concept,3.0,,False,,False,,False
+Digits,Logistic Regression,2026,covariate,3.0,,False,3.0,False,3.0,False
+Digits,Logistic Regression,2026,prior,,3.0,False,3.0,False,,False
+Digits,Logistic Regression,2026,gradual,4.0,,False,4.0,False,6.0,False
+Digits,Logistic Regression,2026,concept,3.0,,False,,False,,False
+Digits,Random Forest,2026,covariate,3.0,3.0,False,3.0,False,3.0,False
+Digits,Random Forest,2026,prior,,4.0,False,3.0,False,,False
+Digits,Random Forest,2026,gradual,4.0,3.0,True,4.0,False,4.0,False
+Digits,Random Forest,2026,concept,3.0,,False,,False,,False
+Digits,Extra Trees,2026,covariate,3.0,3.0,False,3.0,False,3.0,False
+Digits,Extra Trees,2026,prior,,4.0,False,3.0,False,,False
+Digits,Extra Trees,2026,gradual,5.0,4.0,True,4.0,True,5.0,False
+Digits,Extra Trees,2026,concept,3.0,,False,,False,,False
